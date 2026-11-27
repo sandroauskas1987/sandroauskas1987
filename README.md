@@ -28,6 +28,7 @@
 | Проект | Что это | Презентация |
 |---|---|---|
 | [window-configurator](https://github.com/sandroauskas1987/window-configurator) | Онлайн-конструктор окон: редактор на Vue 3/TS, серверная проверка конструкции, расчёт цены и спецификации, КП в PDF, админка на Filament. 46 тестов, Docker | [слайды](https://sandroauskas1987.github.io/window-configurator/) · [демо](https://sandroauskas1987.github.io/window-configurator/demo/) |
+| [university-site](https://github.com/sandroauskas1987/university-site) | Сайт вуза на Laravel 12 + Filament 3: конструктор страниц из 15 типов блоков, админка с ролями, перенос новостей со старой CMS (windows-1251) и 301-редиректы, Docker | [слайды](https://sandroauskas1987.github.io/university-site/) |
 
 ### Стек
 - **LLM:** Claude / Anthropic API, OpenAI-совместимые API, Claude Code, MCP, tool use, структурированный вывод, prompt engineering, RAG, eval
