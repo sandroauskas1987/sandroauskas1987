@@ -23,6 +23,12 @@
   <a href="https://sandroauskas1987.github.io/job-match-agent/"><img src="https://raw.githubusercontent.com/sandroauskas1987/job-match-agent/main/docs/preview.png" width="32%" alt="job-match-agent"></a>
 </p>
 
+### Fullstack / backend
+
+| Проект | Что это | Презентация |
+|---|---|---|
+| [window-configurator](https://github.com/sandroauskas1987/window-configurator) | Онлайн-конструктор окон: редактор на Vue 3/TS, серверная проверка конструкции, расчёт цены и спецификации, КП в PDF, админка на Filament. 46 тестов, Docker | [слайды](https://sandroauskas1987.github.io/window-configurator/) · [демо](https://sandroauskas1987.github.io/window-configurator/demo/) |
+
 ### Стек
 - **LLM:** Claude / Anthropic API, OpenAI-совместимые API, Claude Code, MCP, tool use, структурированный вывод, prompt engineering, RAG, eval
 - **Код:** Python, PHP (Laravel), JavaScript, SQL, Bash
